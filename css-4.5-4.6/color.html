@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS color Examples</title>
+    <style>
+        .by-name {
+            color: forestgreen;
+        }
+        .by-rgb {
+            color: rgb(255, 0, 0);
+        }
+        .by-hex {
+            color: #0000FF;
+        }
+        .by-hsl {
+            color: hsl(120, 100%, 25%);
+        }
+
+        .faded {
+            color: rgba(0, 0, 0, 0.5);
+        }
+        
+        .by-hsla {
+            color: hsla(0, 100%, 50%, 0.3);
+        }
+    </style>
+</head>
+<style>
+    .solid
+    {
+        background-color: LightSkyBlue;
+    }
+    .with-image
+    {
+        background-color: #2b2d5c;   /*color gets drawn first, then the image is drawn on top of it*/
+        background-image: url(images/dots.svg);
+        color:white;
+    }
+    .shorthand
+    {
+        background: darkgreen url(images/dots.svg);
+        color:white;
+    }
+    .clear-box 
+    {
+        border: 2px dashed grey;
+        background: transparent;
+        color: black;
+    }
+    .glass
+    {
+        background-color: rgba(255, 255, 255, 0.5); /*half-transparent white background*/
+        
+    }
+
+    
+</style>
+<body>
+    <h1>Four Ways to Write a Color</h1>
+    <p class="by-name">This text uses a color name.</p>
+    <p class="by-rgb">This text uses an RGB value.</p>
+    <p class="by-hex">This text uses a HEX value.</p>
+    <p class="by-hsl">This text uses an HSL value.</p>
+    <p class="faded">This text uses a RGBA (black at half capacity) value.</p>
+    <p class="see-through">This text uses a HSLA (red at 30% capacity) value.</p>
+
+    <h2>Background Practice</h2>
+    <p class="solid">background-color: LightSkyBlue;</p>
+    <p class="with-image">background-color plus a background-image drawn on top.</p>
+    <p class="shorthand">background shorthand: color and image in one declaration.</p>
+    <p class="clear-box">No background: the bodys color shows through (transparent).</p>
+    <div class="with-image">
+        <p class="glass">A half-transparent paragraph sitting on a dark, dotted div.</p>
+    </div>
+</body>
+</html>
