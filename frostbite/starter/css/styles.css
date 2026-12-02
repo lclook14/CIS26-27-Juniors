@@ -116,7 +116,7 @@ h2 {
   margin-right: 20px;
 }
 
-menu-item h3 {
+.menu-item h3 {
   margin: 0 0 5px;
   color: var(--color-red);
 
@@ -177,6 +177,7 @@ th {
       text-align: center;
       color: var(--color-cream);
       background-color: var(--color-cocoa);
+   }
 /* ----------------------------------------------------------
    STEP 6: PHASE 2 PREVIEW - BOX-SIZING
    (We will write this together.)
