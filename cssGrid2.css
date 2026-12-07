@@ -1,8 +1,11 @@
 body {
     display: grid;
     grid-template-columns: 150px auto 150px;
-    grid-template-rows: 60px 180px 40px}
-
+    grid-template-rows: 60px 180px 40px;
+    grid-template-areas: "head head head"
+                         "nav article aside"
+                         "foot foot foot";
+}
     header {
         background: cornflowerblue;
         grid-area: head;
@@ -30,4 +33,4 @@ body {
         grid-area: foot;
     }
 
-    
+
