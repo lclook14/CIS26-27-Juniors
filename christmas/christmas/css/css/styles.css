@@ -1,0 +1,201 @@
+/* Christmas 2026 Wishlist — Levi Clookey */
+
+/* Temporary Phase 1 colors */
+:root {
+ /* CSS HEX */
+--saddle-brown: #834320ff;
+--amber-earth: #DB861Eff;
+--brick-ember: #BC1E0Eff;
+--carrot-orange: #FA9827ff;
+--silver: #CBC4C1ff;
+ }
+
+/* Body text */
+body {
+  font-family: "Lato", sans-serif;
+  background-color: var(--color-dark);
+  color: var(--color-light);
+}
+
+/* Festive headings */
+h1, h2, h3 {
+  font-family: "Caveat Brush", cursive;
+}
+
+/* Navigation and links */
+nav {
+  background-color: var(--color-accent);
+}
+
+a {
+  color: var(--color-highlight);
+}
+
+.site-name, nav a {
+  color: var(--color-light);
+  text-decoration: none;
+}
+
+nav a:hover {
+  color: var(--color-highlight);
+}
+
+/* Wishlist heading and prices */
+#wishlist h2 {
+  text-align: center;
+  font-size: 2rem;
+}
+
+.price {
+  font-weight: bold;
+  color: var(--color-highlight);
+}
+
+/* Tagline and footer */
+.tagline {
+  font-style: italic;
+}
+
+.site-footer {
+  background-color: var(--color-accent-2);
+}
+
+.copyright {
+  font-size: 0.9rem;
+}
+
+/* Phase 2: box model and page spacing */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+.site-nav, .site-footer, .graphics-strip {
+  padding: 1rem 5%;
+}
+
+#wishlist, .item-detail {
+  max-width: 1150px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+
+.graphics-strip {
+  border-top: 1px solid var(--color-highlight);
+}
+
+/* Shared Christmas photo and centered heading */
+.hero {
+  min-height: 70vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 2rem 1rem;
+  text-align: center;
+  color: var(--color-light);
+  background-color: var(--color-dark);
+  background-image:
+    linear-gradient(
+      color-mix(in srgb, var(--color-dark) 45%, transparent),
+      color-mix(in srgb, var(--color-dark) 75%, transparent)
+    ),
+    url("../img/header.jpg");
+  background-size: cover;
+  background-position: center;
+}
+
+.hero h1 {
+  margin: 0;
+  font-size: clamp(3rem, 9vw, 7rem);
+  text-shadow: 0 2px 5px var(--color-dark);
+}
+
+.hero .tagline {
+  margin: 0.5rem 0;
+  font-size: 1.4rem;
+}
+
+.hero-small {
+  min-height: 35vh;
+}
+
+
+/* Phase 3: wrapping rows for navigation, graphics and footer links */
+.site-nav, .nav-links, .graphics-strip, .site-footer ul {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem 1.5rem;
+}
+
+.site-nav {
+  justify-content: space-between;
+}
+
+.site-name {
+  font-size: 1.5rem;
+}
+
+.nav-links, .site-footer ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.graphics-strip, .site-footer ul {
+  justify-content: center;
+}
+
+/* Santa Tracker navigation button */
+.santa-link {
+  display: inline-block;
+  padding: 0.5rem 1rem;
+  border-radius: 2rem;
+  background-color: var(--color-light);
+  color: var(--color-accent);
+}
+
+.santa-link:hover {
+  color: var(--color-dark);
+  text-decoration: underline;
+}
+
+/* Nine wishlist cards in a responsive grid */
+.card-grid {
+  display: grid;
+  gap: 2rem;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+}
+
+/* Footer graphics on the sides, links in the middle */
+.site-footer {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  justify-items: center;
+  gap: 1rem;
+}
+
+.copyright {
+  grid-column: 1 / -1;
+  text-align: center;
+}
+
+@media (max-width: 480px) {
+  .site-footer {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+
+
