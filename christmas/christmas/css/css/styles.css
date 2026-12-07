@@ -13,8 +13,8 @@
 /* Body text */
 body {
   font-family: "Lato", sans-serif;
-  background-color: var(--color-dark);
-  color: var(--color-light);
+  background-color: var(--saddle-brown);
+  color: var(--silver);
 }
 
 /* Festive headings */
