@@ -24,20 +24,20 @@ h1, h2, h3 {
 
 /* Navigation and links */
 nav {
-  background-color: var(--color-accent);
+  background-color: var(--carrot-orange);
 }
 
 a {
-  color: var(--color-highlight);
+  color: var(--brick-ember);
 }
 
 .site-name, nav a {
-  color: var(--color-light);
+  color: var(--silver);
   text-decoration: none;
 }
 
 nav a:hover {
-  color: var(--color-highlight);
+  color: var(--brick-ember);
 }
 
 /* Wishlist heading and prices */
@@ -48,7 +48,7 @@ nav a:hover {
 
 .price {
   font-weight: bold;
-  color: var(--color-highlight);
+  color: var(--brick-ember);
 }
 
 /* Tagline and footer */
@@ -57,7 +57,7 @@ nav a:hover {
 }
 
 .site-footer {
-  background-color: var(--color-accent-2);
+  background-color: var(--carrot-orange);
 }
 
 .copyright {
@@ -89,7 +89,7 @@ img {
 }
 
 .graphics-strip {
-  border-top: 1px solid var(--color-highlight);
+  border-top: 1px solid var(--brick-ember);
 }
 
 /* Shared Christmas photo and centered heading */
@@ -102,11 +102,11 @@ img {
   padding: 2rem 1rem;
   text-align: center;
   color: var(--color-light);
-  background-color: var(--color-dark);
+  background-color: var(--saddle-brown);
   background-image:
     linear-gradient(
-      color-mix(in srgb, var(--color-dark) 45%, transparent),
-      color-mix(in srgb, var(--color-dark) 75%, transparent)
+      color-mix(in srgb, var(--saddle-brown) 45%, transparent),
+      color-mix(in srgb, var(--saddle-brown) 75%, transparent)
     ),
     url("../img/header.jpg");
   background-size: cover;
@@ -116,7 +116,7 @@ img {
 .hero h1 {
   margin: 0;
   font-size: clamp(3rem, 9vw, 7rem);
-  text-shadow: 0 2px 5px var(--color-dark);
+  text-shadow: 0 2px 5px var(--saddle-brown);
 }
 
 .hero .tagline {
@@ -160,12 +160,12 @@ img {
   display: inline-block;
   padding: 0.5rem 1rem;
   border-radius: 2rem;
-  background-color: var(--color-light);
-  color: var(--color-accent);
+  background-color: var(--silver);
+  color: var(--brick-ember);
 }
 
 .santa-link:hover {
-  color: var(--color-dark);
+  color: var(--saddle-brown);
   text-decoration: underline;
 }
 
