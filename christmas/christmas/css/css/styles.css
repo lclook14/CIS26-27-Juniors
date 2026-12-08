@@ -108,7 +108,7 @@ img {
       color-mix(in srgb, var(--saddle-brown) 45%, transparent),
       color-mix(in srgb, var(--saddle-brown) 75%, transparent)
     ),
-    url(img/header.jpg);
+    url(/christmas/christmas/img/header.jpg);
   background-size: cover;
   background-position: center;
 }
