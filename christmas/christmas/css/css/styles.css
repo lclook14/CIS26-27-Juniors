@@ -1,201 +1,193 @@
-/* Christmas 2026 Wishlist — Levi Clookey */
-
-/* Temporary Phase 1 colors */
-:root {
- /* CSS HEX */
---saddle-brown: #834320ff;
---amber-earth: #DB861Eff;
---brick-ember: #BC1E0Eff;
---carrot-orange: #FA9827ff;
---silver: #CBC4C1ff;
- }
-
-/* Body text */
-body {
-  font-family: "Lato", sans-serif;
-  background-color: var(--saddle-brown);
-  color: var(--silver);
-}
-
-/* Festive headings */
-h1, h2, h3 {
-  font-family: "Caveat Brush", cursive;
-}
-
-/* Navigation and links */
-nav {
-  background-color: var(--carrot-orange);
-}
-
-a {
-  color: var(--brick-ember);
-}
-
-.site-name, nav a {
-  color: var(--silver);
-  text-decoration: none;
-}
-
-nav a:hover {
-  color: var(--brick-ember);
-}
-
-/* Wishlist heading and prices */
-#wishlist h2 {
-  text-align: center;
-  font-size: 2rem;
-}
-
-.price {
-  font-weight: bold;
-  color: var(--brick-ember);
-}
-
-/* Tagline and footer */
-.tagline {
-  font-style: italic;
-}
-
-.site-footer {
-  background-color: var(--carrot-orange);
-}
-
-.copyright {
-  font-size: 0.9rem;
-}
-
-/* Phase 2: box model and page spacing */
-* {
-  box-sizing: border-box;
-}
-
-body {
-  margin: 0;
-}
-
-img {
-  max-width: 100%;
-  height: auto;
-}
-
-.site-nav, .site-footer, .graphics-strip {
-  padding: 1rem 5%;
-}
-
-#wishlist, .item-detail {
-  max-width: 1150px;
-  margin: 0 auto;
-  padding: 2rem 1rem;
-}
-
-.graphics-strip {
-  border-top: 1px solid var(--brick-ember);
-}
-
-/* Shared Christmas photo and centered heading */
-.hero {
-  min-height: 70vh;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
-  padding: 2rem 1rem;
-  text-align: center;
-  color: var(--color-light);
-  background-color: var(--saddle-brown);
-  background-image:
-    linear-gradient(
-      color-mix(in srgb, var(--saddle-brown) 45%, transparent),
-      color-mix(in srgb, var(--saddle-brown) 75%, transparent)
-    ),
-    url(/christmas/christmas/img/header.jpg);
-  background-size: cover;
-  background-position: center;
-}
-
-.hero h1 {
-  margin: 0;
-  font-size: clamp(3rem, 9vw, 7rem);
-  text-shadow: 0 2px 5px var(--saddle-brown);
-}
-
-.hero .tagline {
-  margin: 0.5rem 0;
-  font-size: 1.4rem;
-}
-
-.hero-small {
-  min-height: 35vh;
-}
-
-
-/* Phase 3: wrapping rows for navigation, graphics and footer links */
-.site-nav, .nav-links, .graphics-strip, .site-footer ul {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 0.75rem 1.5rem;
-}
-
-.site-nav {
-  justify-content: space-between;
-}
-
-.site-name {
-  font-size: 1.5rem;
-}
-
-.nav-links, .site-footer ul {
-  margin: 0;
-  padding: 0;
-  list-style: none;
-}
-
-.graphics-strip, .site-footer ul {
-  justify-content: center;
-}
-
-/* Santa Tracker navigation button */
-.santa-link {
-  display: inline-block;
-  padding: 0.5rem 1rem;
-  border-radius: 2rem;
-  background-color: var(--silver);
-  color: var(--brick-ember);
-}
-
-.santa-link:hover {
-  color: var(--saddle-brown);
-  text-decoration: underline;
-}
-
-/* Nine wishlist cards in a responsive grid */
-.card-grid {
-  display: grid;
-  gap: 2rem;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
-}
-
-/* Footer graphics on the sides, links in the middle */
-.site-footer {
-  display: grid;
-  grid-template-columns: auto 1fr auto;
-  align-items: center;
-  justify-items: center;
-  gap: 1rem;
-}
-
-.copyright {
-  grid-column: 1 / -1;
-  text-align: center;
-}
-
-@media (max-width: 480px) {
-  .site-footer {
-    grid-template-columns: 1fr;
-  }
-}
-
-
-
-
+/* Christmas 2026 Wishlist. Name: Levi Clookey */ 
+/* Example palette sampled from img/header.jpg */ 
+:root { 
+  --color-dark: #101b16; 
+  --color-accent: #692c1e; 
+  --color-accent-2: #33392c; 
+  --color-light: #fff4df; 
+  --color-highlight: #f0b85b; 
+} 
+ 
+/* Page text */ 
+body { 
+  font-family: "Lato", sans-serif; 
+  background-color: var(--color-dark); 
+  color: var(--color-light); 
+} 
+ 
+/* Festive headings */ 
+h1, h2, h3 { 
+  font-family: "Caveat Brush", serif; 
+} 
+ 
+/* Navigation and links */ 
+nav { background-color: var(--color-accent); } 
+.site-name, nav a { 
+  color: var(--color-light); 
+  text-decoration: none; 
+} 
+nav a:hover { color: var(--color-highlight); } 
+a { color: var(--color-highlight); } 
+ 
+/* Wishlist heading and prices */ 
+#wishlist h2 { 
+  text-align: center; 
+  font-size: 2rem; 
+} 
+.price { 
+  color: var(--color-highlight); 
+  font-weight: bold; 
+} 
+ 
+/* Tagline and footer */ 
+.tagline { font-style: italic; } 
+.copyright { font-size: 0.9rem; } 
+.site-footer { background-color: var(--color-accent-2); } 
+ 
+/* Box model and page width */ 
+* { box-sizing: border-box; } 
+body { margin: 0; } 
+img { max-width: 100%; height: auto; } 
+.site-nav, .site-footer, .graphics-strip { padding: 1rem 5%; } 
+#wishlist, .item-detail { 
+  max-width: 1150px; 
+  margin: 0 auto; 
+  padding: 2rem 1rem; 
+} 
+.graphics-strip { border-top: 1px solid var(--color-highlight); } 
+ 
+/* Shared hero, with a shaded layer for readable type */ 
+.hero { 
+  min-height: 70vh; 
+  display: flex; 
+  flex-direction: column; 
+  justify-content: center; 
+  align-items: center; 
+  text-align: center; 
+  padding: 2rem 1rem; 
+  background-image: linear-gradient(color-mix(in srgb, var(--color-dark) 45%, transparent), color-mix(in srgb, var(--color-dark) 75%, transparent)), url("../img/header.jpg"); 
+  background-size: cover; 
+  background-position: center; 
+} 
+.hero h1 { 
+  font-size: clamp(3rem, 9vw, 7rem); 
+  margin: 0; 
+  text-shadow: 0 2px 5px var(--color-dark); 
+} 
+.hero .tagline { font-size: 1.4rem; margin: 0.5rem 0; } 
+.hero-small { min-height: 35vh; } 
+ 
+/* Phase 3: navigation and graphics in wrapping rows */ 
+.site-nav, .nav-links, .graphics-strip, .site-footer ul { 
+  display: flex; 
+  flex-wrap: wrap; 
+  gap: 0.75rem 1.5rem; 
+  align-items: center; 
+} 
+.site-nav { justify-content: space-between; } 
+.nav-links, .site-footer ul { padding: 0; margin: 0; list-style: none; } 
+.site-name { font-size: 1.5rem; } 
+.santa-link { 
+  display: inline-block; 
+  background-color: var(--color-light); 
+  color: var(--color-accent); 
+  padding: 0.5rem 1rem; 
+  border-radius: 2rem; 
+} 
+.santa-link:hover { color: var(--color-dark); text-decoration: underline; } 
+.graphics-strip, .site-footer ul { justify-content: center; } 
+ 
+/* Wishlist grid: one, two, or three columns as space allows */ 
+.card-grid { 
+  display: grid; 
+  gap: 2rem; 
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); 
+} 
+ 
+/* Footer columns and centered links */ 
+.site-footer { 
+  display: grid; 
+  grid-template-columns: auto 1fr auto; 
+  gap: 1rem; 
+  align-items: center; 
+  justify-items: center; 
+} 
+.copyright { grid-column: 1 / -1; text-align: center; } 
+@media (max-width: 480px) { 
+  .site-footer { grid-template-columns: 1fr; } 
+} 
+ 
+/* Phase 4: wishlist cards */ 
+.card { 
+  display: flex; 
+  flex-direction: column; 
+  min-width: 0; 
+  background-color: var(--color-accent-2); 
+  color: var(--color-light); 
+  border-radius: 1rem; 
+  box-shadow: 0 4px 14px color-mix(in srgb, var(--color-dark) 65%, transparent); 
+  overflow: hidden; 
+  transition: transform 180ms ease; 
+} 
+ 
+@media (hover: hover) { 
+  .card:hover { transform: translateY(-6px); } 
+} 
+ 
+.card > img { 
+  display: block; 
+  width: 100%; 
+  aspect-ratio: 4 / 3; 
+  object-fit: cover; 
+} 
+ 
+.card-body { 
+  flex: 1; 
+  display: flex; 
+  flex-direction: column; 
+  align-items: flex-start; 
+  gap: 0.75rem; 
+  padding: 1.25rem; 
+} 
+ 
+.card-body h3, .card-body p { margin: 0; } 
+.card-body h3 { font-size: 1.6rem; } 
+.card-body .description { line-height: 1.5; } 
+.card-body .button { margin-top: auto; } 
+ 
+.button { 
+  display: inline-block; 
+  padding: 0.65rem 1.1rem; 
+  border-radius: 2rem; 
+  background-color: var(--color-highlight); 
+  color: var(--color-dark); 
+  font-weight: bold; 
+  text-decoration: none; 
+} 
+.button:hover, .button:focus-visible { 
+  background-color: var(--color-light); 
+  color: var(--color-dark); 
+} 
+ 
+/* Phase 5: individual item pages */ 
+.item-detail { 
+  display: grid; 
+  grid-template-columns: repeat(2, minmax(0, 1fr)); 
+  gap: 3rem; 
+  align-items: start; 
+} 
+ 
+.item-photo img { 
+  display: block; 
+  width: 100%; 
+  height: auto; 
+  border-radius: 1rem; 
+} 
+ 
+.item-info { line-height: 1.6; } 
+.item-info h2 { margin-top: 0; } 
+.back-link { display: block; margin-top: 1rem; } 
+ 
+@media (max-width: 760px) { 
+  .item-detail { grid-template-columns: 1fr; gap: 1.5rem; } 
+} 
