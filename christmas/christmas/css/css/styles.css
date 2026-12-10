@@ -54,7 +54,7 @@ img { max-width: 100%; height: auto; }
   margin: 0 auto; 
   padding: 2rem 1rem; 
 } 
-.graphics-strip { border-top: 1px solid var(--color-highlight); } 
+.graphics-strip { border-top: 1px solid var(--color-higlight); } 
  
 /* Shared hero, with a shaded layer for readable type */ 
 .hero { 
@@ -65,7 +65,7 @@ img { max-width: 100%; height: auto; }
   align-items: center; 
   text-align: center; 
   padding: 2rem 1rem; 
-  background-image: linear-gradient(color-mix(in srgb, var(--color-dark) 45%, transparent), color-mix(in srgb, var(--color-dark) 75%, transparent)), url("img/photos/header.jpg"); 
+  background-image: linear-gradient(color-mix(in srgb, var(--color-dark) 45%, transparent), color-mix(in srgb, var(--color-dark) 75%, transparent)), url("img/header.jpg"); 
   background-size: cover; 
   background-position: center; 
 } 
