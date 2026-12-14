@@ -191,3 +191,28 @@ img { max-width: 100%; height: auto; }
 @media (max-width: 760px) { 
   .item-detail { grid-template-columns: 1fr; gap: 1.5rem; } 
 } 
+
+.js .menu-toggle { 
+  display: block; 
+  padding: 0.45rem 1rem;
+  border: 2px solid var(--color-light);
+  border-radius: 6px;
+  background: transparent;
+  color: var(--color-light)
+  
+}
+
+.js. .nav-links { display: none; 
+width: 100%;
+flex-direction: column;
+align-items: stretch;
+padding-bottom: 0.5rem;
+}
+
+.js .nav-links.open { 
+  display: flex; 
+}
+
+.js .nav-links .santa-link {
+  text-align: center;
+}
